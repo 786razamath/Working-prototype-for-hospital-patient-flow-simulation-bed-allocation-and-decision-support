@@ -105,3 +105,40 @@ pip install -r requirements.txt
 ## Project Screenshots
 
 ![Hospital Performance Summary](Hospital%20Performance%20Summary.png)
+
+### 2. Hospital Bed Utilisation
+
+![Hospital Bed Utilisation](Hospital%20Bed%20Utilisation.png)
+
+### 3. Bed Utilisation Comparison
+
+![Bed Utilisation Comparison](Bed%20Utilisation%20Comparison.png)
+
+### 4. Average Patient Waiting Time
+
+![Average Patient Waiting Time](Average%20Patient%20Waiting%20Time.png)
+
+### 5. Waiting Time Comparison
+
+![Waiting Time Comparison](Waiting%20Time%20Comparison.png)
+
+### 6. Ward-wise Performance
+
+![Ward-wise Performance](Ward-wise%20Performance.png)
+
+### 7. Patient Simulation Records
+
+![Patient Simulation Records](Patient%20Simulation%20Records.png)
+
+### 8. Overall Scenario Comparison
+
+![Overall Scenario Comparison](Overall%20Scenario%20Comparison.png)
+
+### 9. Replication Results
+
+![Replication Results](Replication%20Results.png)
+
+### 10. Results and Developer Profile
+
+![Results and Developer Profile](Downloads%20results%20and%20Developer%27s%20profile.png)
+
