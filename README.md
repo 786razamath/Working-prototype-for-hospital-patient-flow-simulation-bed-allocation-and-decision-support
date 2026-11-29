@@ -99,39 +99,49 @@ Install the required dependencies:
 
 pip install -r requirements.txt
 
+
 ---
 
 ## Project Screenshots
 
-The following screenshots demonstrate the simulation outputs, hospital performance indicators, patient waiting times, bed utilisation, and scenario comparison results.
+### Hospital Performance Summary
 
-### 1. Hospital Performance Summary
-![Hospital Performance Summary](./Hospital%20Performance%20Summary.png)
+![Hospital Performance Summary](Hospital%20Performance%20Summary.png)
 
-### 2. Hospital Bed Utilisation
-![Hospital Bed Utilisation](./Hospital%20Bed%20Utilisation.png)
+### Hospital Bed Utilisation
 
-### 3. Bed Utilisation Comparison
-![Bed Utilisation Comparison](./Bed%20Utilisation%20Comparison.png)
+![Hospital Bed Utilisation](Hospital%20Bed%20Utilisation.png)
 
-### 4. Average Patient Waiting Time
-![Average Patient Waiting Time](./Average%20Patient%20Waiting%20Time.png)
+### Bed Utilisation Comparison
 
-### 5. Waiting Time Comparison
-![Waiting Time Comparison](./Waiting%20Time%20Comparison.png)
+![Bed Utilisation Comparison](Bed%20Utilisation%20Comparison.png)
 
-### 6. Ward-wise Performance
-![Ward-wise Performance](./Ward-wise%20Performance.png)
+### Average Patient Waiting Time
 
-### 7. Patient Simulation Records
-![Patient Simulation Records](./Patient%20Simulation%20Records.png)
+![Average Patient Waiting Time](Average%20Patient%20Waiting%20Time.png)
 
-### 8. Overall Scenario Comparison
-![Overall Scenario Comparison](./Overall%20Scenario%20Comparison.png)
+### Waiting Time Comparison
 
-### 9. Replication Results
-![Replication Results](./Replication%20Results.png)
+![Waiting Time Comparison](Waiting%20Time%20Comparison.png)
 
-### 10. Results and Developer Profile
-![Results and Developer Profile](./Downloads%20results%20and%20Developer%27s%20profile.png)
+### Ward-wise Performance
+
+![Ward-wise Performance](Ward-wise%20Performance.png)
+
+### Patient Simulation Records
+
+![Patient Simulation Records](Patient%20Simulation%20Records.png)
+
+### Overall Scenario Comparison
+
+![Overall Scenario Comparison](Overall%20Scenario%20Comparison.png)
+
+### Replication Results
+
+![Replication Results](Replication%20Results.png)
+
+### Results and Developer Profile
+
+![Results and Developer Profile](Downloads%20results%20and%20Developer%27s%20profile.png)
+
 
