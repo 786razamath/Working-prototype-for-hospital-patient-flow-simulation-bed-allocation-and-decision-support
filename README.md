@@ -96,10 +96,8 @@ All four implemented reliability checks passed.
 Install the required dependencies:
 
 ```bash
+
 pip install -r requirements.txt
-
----
-
 
 ---
 
@@ -136,3 +134,4 @@ The following screenshots demonstrate the simulation outputs, hospital performan
 
 ### 10. Results and Developer Profile
 ![Results and Developer Profile](./Downloads%20results%20and%20Developer%27s%20profile.png)
+
