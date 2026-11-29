@@ -91,57 +91,17 @@ The prototype was tested for:
 
 All four implemented reliability checks passed.
 
+
 ## 7. Installation
 
 Install the required dependencies:
 
 ```bash
-
 pip install -r requirements.txt
-
+```
 
 ---
 
 ## Project Screenshots
 
-### Hospital Performance Summary
-
 ![Hospital Performance Summary](Hospital%20Performance%20Summary.png)
-
-### Hospital Bed Utilisation
-
-![Hospital Bed Utilisation](Hospital%20Bed%20Utilisation.png)
-
-### Bed Utilisation Comparison
-
-![Bed Utilisation Comparison](Bed%20Utilisation%20Comparison.png)
-
-### Average Patient Waiting Time
-
-![Average Patient Waiting Time](Average%20Patient%20Waiting%20Time.png)
-
-### Waiting Time Comparison
-
-![Waiting Time Comparison](Waiting%20Time%20Comparison.png)
-
-### Ward-wise Performance
-
-![Ward-wise Performance](Ward-wise%20Performance.png)
-
-### Patient Simulation Records
-
-![Patient Simulation Records](Patient%20Simulation%20Records.png)
-
-### Overall Scenario Comparison
-
-![Overall Scenario Comparison](Overall%20Scenario%20Comparison.png)
-
-### Replication Results
-
-![Replication Results](Replication%20Results.png)
-
-### Results and Developer Profile
-
-![Results and Developer Profile](Downloads%20results%20and%20Developer%27s%20profile.png)
-
-
