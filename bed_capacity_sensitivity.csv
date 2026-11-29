@@ -1,0 +1,4 @@
+Scenario,Total Beds,Average Arrivals,Average Allocated,Average Waiting Time (Hours),Bed Utilisation (%)
+Reduced Capacity,16,207.6,207.6,0.7701412305385925,48.52469475657498
+Baseline Capacity,20,207.6,207.6,0.07470402064460561,38.81867474436347
+Increased Capacity,24,207.6,207.6,0.0,32.34889562030288
